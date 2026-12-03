@@ -1,7 +1,7 @@
 """Fetch Deed's newest signed log heads and add the ones this repository does not have yet.
 
 Never changes a published head: if the server returns different content for a file that is already here, this
-fails. ``latest.json`` is the only file that is overwritten. Standard library only."""
+fails. Only the ``*latest.json`` pointers are overwritten. Standard library only."""
 import json
 import os
 import sys
@@ -22,7 +22,7 @@ for name, text in sorted(data.get("files", {}).items()):
         problems.append(f"unexpected file name {name!r}")
         continue
     path = Path(name)
-    if name == "latest.json":
+    if name.endswith("latest.json"):  # latest.json, audit-latest.json: pointers, rewritten each time
         path.write_text(text, encoding="utf-8", newline="\n")
     elif not path.exists():
         path.write_text(text, encoding="utf-8", newline="\n")

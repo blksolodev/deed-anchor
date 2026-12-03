@@ -16,7 +16,7 @@ anyone who cloned this repository at any time can show which heads existed then.
 |---|---|
 | `sth-<tree size>-<time>.json` | A signed Merkle tree head of the registration log, with RFC 3161 timestamp tokens from outside authorities when they answered |
 | `audit-<entries>-<time>.json` | A signed head of the audit log's hash chain |
-| `latest.json` | The newest registration-log head (overwritten each time) |
+| `latest.json`, `audit-latest.json` | The newest head of each log (overwritten each time) |
 | `ANCHORS.jsonl` | One line per head, in the order they were published. Append-only |
 
 No file contains a creator's name, a work, a web address or any personal data: only hashes, sizes, times,
