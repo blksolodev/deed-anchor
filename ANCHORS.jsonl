@@ -1,3 +1,4 @@
 {"file": "sth-000000000009-2026-12-08T1717091803910000.json", "log": "possession", "root_hash": "23c6cd3c7b45a19b151c350342944dc744943a2f84f80b64fb256bd2735231b7", "signed_at": "2026-12-08T17:17:09.180391+00:00", "tree_size": 9}
 {"entries": 61, "file": "audit-000000000061-20261208T1717087415940000.json", "head_hash": "c66b700ba9e5c672afffd4bdd86de1c2cc053e31e2e06577b99c1b68e4a1e113", "log": "audit", "signed_at": "2026-12-08T17:17:08.741594+00:00"}
 {"entries": 62, "file": "audit-000000000062-20261209T0249084882010000.json", "head_hash": "a220883098cac243bef837216d2de4e8ecdc48d6e1aab27fbec00d4e404afa14", "log": "audit", "signed_at": "2026-12-09T02:49:08.488201+00:00"}
+{"file": "sth-000000000009-2026-12-10T0701272547610000.json", "log": "possession", "root_hash": "23c6cd3c7b45a19b151c350342944dc744943a2f84f80b64fb256bd2735231b7", "signed_at": "2026-12-10T07:01:27.254761+00:00", "tree_size": 9}
